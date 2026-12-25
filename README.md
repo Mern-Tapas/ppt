@@ -46,6 +46,10 @@ Upload everything inside `out/` to any static web host. It must sit at the root 
 - Notes open on the same screen, so the audience sees them too.
 - `#/3` in the address opens slide 3. `?lang=en` or `?lang=hi` sets the language, for example `/?lang=en#/3`. Without it, the last choice is used; the first time, Hindi.
 
+## Change the animation speed
+
+Change `SPEED` in `lib/motion.ts`, then build again: 1 is faster, 0.6 is slower.
+
 ## Change text
 
 Edit `content.json`, then run `npm run build`. Every text needs both `hi` and `en`; the build stops if one is missing. After a change, look at that slide in both languages, because longer text may need more room.
@@ -64,7 +68,8 @@ Put the new file in `public/assets/` with the **same name and type**, then build
 | `photos/report-a.jpg` (also on slides 3 and 5), `photos/report-b.jpg` | 600 × 400 |
 | `screens/website-home.jpg` | 1452 × 823 |
 | `screens/website-report-mobile.jpg` | 489 × 980 |
-| `screens/report-form-mandatory.png`, `screens/tracking-3-points.png` | 640 × 242 |
+| `screens/report-form-place.jpg` | 726 × 240 |
+| `screens/tracking-3-points.png` | 640 × 242 |
 | `screens/website-header.png` | 370 × 65 |
 
 The cover is two layers cut from `assets/originals/cover-photo-full.png`: the street and, in front of the name, the officers. Replace both together.

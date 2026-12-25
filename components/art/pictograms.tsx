@@ -72,7 +72,25 @@ const Fir = () => (
 /** Keyed by the icon names of slide 2 in content.json */
 export const pictograms: Record<string, () => ReactNode> = { users: Direct, globe: Languages, "book-open": Fir };
 
-/** Card 4: the number stops at the senior admin's switch and does not reach the station. */
+/** Card 4: the number is wiped out of the form field, and the empty field is still accepted. */
+export function EmptyField() {
+  return (
+    <svg aria-hidden width="464" height="112" viewBox="0 0 464 112" fill="none">
+      <rect x="3" y="17" width="346" height="78" rx="16" fill="#F7F4FD" stroke="#8B5CF0" strokeWidth="4" />
+      <rect x="26" y="33" width="28" height="46" rx="6" fill="#5E31BE" />
+      <path d="M35 71H45" stroke="#fff" strokeWidth="4" strokeLinecap="round" />
+      <path d="M76 36V76" stroke="#5E31BE" strokeWidth="4" strokeLinecap="round" />
+      {Array.from({ length: 10 }, (_, i) => <circle key={i} data-a="digit" cx={100 + i * 24} cy="56" r="7" fill="#5E31BE" opacity="0.14" />)}
+      <path d="M356 56H380" stroke="#1FA055" strokeWidth="6" strokeLinecap="round" />
+      <g data-a="accepted">
+        <circle cx="422" cy="56" r="36" fill="#1FA055" />
+        <path d="M406 57L418 69L440 45" stroke="#fff" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+    </svg>
+  );
+}
+
+/** Card 5: the number stops at the senior admin's switch and does not reach the station. */
 export function NumberSwitch() {
   return (
     <svg aria-hidden width="496" height="112" viewBox="0 0 496 112" fill="none">

@@ -10,6 +10,9 @@ export { gsap };
 
 export const MOTION_OK = "(prefers-reduced-motion: no-preference)";
 
+/** Speed of all slide motion: 1 is as written in the slides, lower is slower. */
+export const SPEED = 0.75;
+
 /** idle: hidden, at the start · active: plays · leaving: entrance at its end, loops stopped · still: overview, no motion */
 export type Phase = "idle" | "active" | "leaving" | "still";
 export type SlideProps = { phase: Phase };
@@ -74,6 +77,8 @@ export function useSlideMotion(root: RefObject<HTMLElement | null>, phase: Phase
           },
         });
         build(tl, loops, gsap.utils.selector(root));
+        tl.timeScale(SPEED);
+        loops.timeScale(SPEED);
         apply.current = (p) => {
           if (p === "leaving") {
             loops.pause();

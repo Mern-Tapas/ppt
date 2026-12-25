@@ -25,7 +25,7 @@ The project lives in this folder, next to `content.json`. `reference/` and `asse
 export default function What({ phase }: SlideProps) {
   const root = useRef<HTMLElement>(null);
   useSlideMotion(root, phase, (tl, loops, q) => {
-    // tl: entrance, paused at 0; ends by 2.5s, main content readable by 1.2s
+    // tl: entrance, paused at 0; ends by 2.5s, main content readable by 1.2s, before SPEED in lib/motion.ts slows it
     // loops: ambient timeline, starts after tl, stops when the slide is left
     // q: selector limited to this slide
     tl.from(q("[data-a=title]"), enter, 0);

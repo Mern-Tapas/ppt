@@ -7,7 +7,7 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { slides } from "@/components/slides";
 import { content } from "@/lib/content";
 import { T, useLang } from "@/lib/i18n";
-import { gsap, MOTION_OK, type Phase } from "@/lib/motion";
+import { gsap, MOTION_OK, SPEED, type Phase } from "@/lib/motion";
 import { ui } from "@/lib/ui-text";
 import { useDeck } from "@/lib/useDeck";
 import { Controls } from "./Controls";
@@ -65,7 +65,8 @@ export function Deck() {
         // The old background stays opaque below, so the cross-fade never dips to black.
         tl.fromTo(inBg, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0)
           .to(outContent, { x: -60 * dir, opacity: 0, duration: 0.35, ease: "power2.out" }, 0)
-          .fromTo(inContent, { x: 60 * dir, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.1);
+          .fromTo(inContent, { x: 60 * dir, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.1)
+          .timeScale(SPEED);
       } else {
         tl.fromTo([inBg, inContent], { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, 0)
           .to(outContent, { opacity: 0, duration: 0.15, ease: "none" }, 0);
