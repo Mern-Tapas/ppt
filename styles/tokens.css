@@ -1,0 +1,37 @@
+:root {
+  --purple: #5e31be;
+  --purple-light: #8a5af0;
+  --purple-deep: #2b1263;
+  --ink: #17131f;
+  --dark-bg: #120e1c;
+  --footer-dark: #0c0815;
+  --light-bg: #f7f4fd;
+  --lilac: #e9e0fb;
+  --text-soft: #554e63;
+  --text-soft-on-dark: #cfc3ec;
+  --amber: #ffc94d;
+  --green: #1f9d55;
+  --red: #e5484d;
+
+  /* From reference/slides.css */
+  --on-dark: #fbf9ff;
+  --purple-mid: #4a20a3;
+  --tile: linear-gradient(135deg, #7c4be4 0%, #4a20a3 100%);
+}
+
+@theme inline {
+  --color-purple: var(--purple);
+  --color-purple-light: var(--purple-light);
+  --color-purple-deep: var(--purple-deep);
+  --color-ink: var(--ink);
+  --color-dark-bg: var(--dark-bg);
+  --color-footer-dark: var(--footer-dark);
+  --color-light-bg: var(--light-bg);
+  --color-lilac: var(--lilac);
+  --color-amber: var(--amber);
+  --color-green: var(--green);
+  --color-red: var(--red);
+  --color-on-dark: var(--on-dark);
+  --font-head: var(--font-anek), Arial, sans-serif;
+  --font-body: var(--font-hind), Arial, sans-serif;
+}

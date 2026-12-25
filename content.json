@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": { "hi": "सुराग | इंदौर पुलिस कमिश्नरेट", "en": "Suraag | Indore Police Commissionerate" },
+    "description": { "hi": "गोपनीय ड्रग रिपोर्टिंग पोर्टल की प्रस्तुति", "en": "Presentation of the confidential drug-reporting portal" },
+    "siteUrl": "https://suraag.online/",
+    "siteLabel": "suraag.online"
+  },
+  "footer": {
+    "left": { "hi": "इंदौर पुलिस कमिश्नरेट", "en": "Indore Police Commissionerate" },
+    "rightSmall": { "hi": "निर्माता", "en": "Developed by" },
+    "rightBold": { "hi": "Tech Fox Solution", "en": "Tech Fox Solution" }
+  },
+  "controls": {
+    "previous": { "hi": "पिछली स्लाइड", "en": "Previous slide" },
+    "next": { "hi": "अगली स्लाइड", "en": "Next slide" },
+    "overview": { "hi": "सभी स्लाइड", "en": "All slides" },
+    "language": { "hi": "भाषा", "en": "Language" },
+    "fullscreen": { "hi": "फ़ुल स्क्रीन", "en": "Full screen" },
+    "notes": { "hi": "वक्ता के नोट्स", "en": "Speaker notes" }
+  },
+  "codes": { "reporter": "SO-JAUZ-97FN-K9LW", "receiver": "SO-PG34YN" },
+  "slides": [
+    {
+      "id": "cover",
+      "theme": "photo",
+      "title": { "hi": "सुराग", "en": "Suraag" },
+      "fullForm": "Secure Unnamed Reporting And Alert Gateway",
+      "tagline": { "hi": "ड्रग्स मुक्त इंदौर, सुरक्षित भविष्य की ओर", "en": "A drug-free Indore, towards a safer future" },
+      "notes": {
+        "hi": "नमस्कार सर। यह सुराग है, इंदौर पुलिस कमिश्नरेट का गोपनीय ड्रग रिपोर्टिंग पोर्टल। नाम और डोमेन अब फ़ाइनल हैं।",
+        "en": "Good morning, sir. This is Suraag, the confidential drug-reporting portal of the Indore Police Commissionerate. The name and the domain are now final."
+      }
+    },
+    {
+      "id": "what",
+      "theme": "light",
+      "title": { "hi": "सुराग क्या है", "en": "What is Suraag" },
+      "subtitle": { "hi": "एक गोपनीय वेबसाइट, जो ड्रग्स की सूचना नागरिक से सीधे इंदौर पुलिस तक पहुँचाती है", "en": "A confidential website that takes drug information from citizens straight to Indore Police" },
+      "items": [
+        { "icon": "users", "title": { "hi": "सीधे सीनियर अधिकारी तक", "en": "Straight to senior officers" }, "text": { "hi": "सूचना सबसे पहले वही देखते हैं", "en": "Senior officers see it first" } },
+        { "icon": "globe", "title": { "hi": "तीन भाषाएँ", "en": "Three languages" }, "text": { "hi": "हिंदी, अंग्रेज़ी और हिंग्लिश", "en": "Hindi, English and Hinglish" } },
+        { "icon": "book-open", "title": { "hi": "FIR का विकल्प नहीं", "en": "Not a replacement for an FIR" }, "text": { "hi": "FIR के लिए थाने जाना ज़रूरी है", "en": "An FIR still needs a police station" } }
+      ],
+      "caption": { "hi": "वेबसाइट की असली स्क्रीन", "en": "Actual screens of the website" },
+      "notes": {
+        "hi": "सुराग नागरिक को सीधे इंदौर पुलिस से जोड़ता है। यह FIR का विकल्प नहीं है, यह बात वेबसाइट पर भी साफ़ लिखी है।",
+        "en": "Suraag links citizens directly with Indore Police. It does not replace an FIR, and the website says so clearly."
+      }
+    },
+    {
+      "id": "changes",
+      "theme": "light",
+      "title": { "hi": "सर के बताए 5 बदलाव", "en": "5 changes suggested by sir" },
+      "items": [
+        { "number": 1, "title": { "hi": "नाम फ़ाइनल", "en": "Name is final" }, "image": "screens/website-header.png", "alt": { "hi": "सुराग का नाम, लोगो और पूरा नाम", "en": "Suraag name, logo and full form" } },
+        { "number": 2, "title": { "hi": "अनिवार्य सवाल पर निशान", "en": "Mandatory questions are marked" }, "text": { "hi": "रिपोर्ट फ़ॉर्म में लाल स्टार", "en": "A red star in the report form" }, "image": "screens/report-form-mandatory.png", "alt": { "hi": "रिपोर्ट फ़ॉर्म का सवाल, लाल स्टार के साथ", "en": "Report form question marked with a red star" } },
+        { "number": 3, "title": { "hi": "ट्रैकिंग में 3 पॉइंट", "en": "3 points in tracking" }, "text": { "hi": "मिली, कार्रवाई जारी, बंद", "en": "Received, In progress, Closed" }, "image": "screens/tracking-3-points.png", "alt": { "hi": "रिपोर्ट ट्रैकिंग के तीन पॉइंट", "en": "Report tracking with three points" } },
+        { "number": 4, "title": { "hi": "नंबर भेजना अब वैकल्पिक", "en": "Sending the number is optional" }, "text": { "hi": "सीनियर एडमिन न चाहें तो मोबाइल नंबर आगे पुलिस स्टेशन को नहीं जाएगा", "en": "If the senior admin does not want to, the mobile number is not sent on to the police station" } },
+        { "number": 5, "title": { "hi": "EXIF डेटा फ़ीचर हटाया", "en": "EXIF data feature removed" }, "text": { "hi": "यूज़र के अपलोड किए मीडिया से हटाया गया", "en": "Removed from media uploaded by the user" } }
+      ],
+      "notes": {
+        "hi": "ये पाँचों बदलाव सर ने बताए थे। मोबाइल नंबर देना नागरिक के लिए वैकल्पिक है; दिया भी हो, तो उसे आगे पुलिस स्टेशन को भेजना है या नहीं, यह सीनियर एडमिन तय करते हैं।",
+        "en": "Sir suggested all five changes. Giving a mobile number is optional for the citizen. Even when it is given, the senior admin decides whether to send it on to the police station."
+      }
+    },
+    {
+      "id": "anonymity",
+      "theme": "violet",
+      "title": { "hi": "पूरी गोपनीयता", "en": "Complete anonymity" },
+      "subtitle": { "hi": "सूचना देने वाले और पाने वाले, दोनों का रेफ़रेंस नंबर अलग", "en": "Reporter and receiver each have a different reference number" },
+      "reporter": { "label": { "hi": "सूचना देने वाले का कोड", "en": "Reporter’s code" }, "text": { "hi": "यह ट्रैकिंग कोड सिर्फ़ नागरिक के पास", "en": "Only the citizen has this tracking code" } },
+      "receiver": { "label": { "hi": "सूचना प्राप्त करने वाले का कोड", "en": "Receiver’s code" }, "text": { "hi": "सिर्फ़ पुलिस पोर्टल के अंदर इस्तेमाल", "en": "Used inside the police portal" } },
+      "items": [
+        { "icon": "key-round", "title": { "hi": "लॉगिन नहीं", "en": "No login" } },
+        { "icon": "users", "title": { "hi": "नाम नहीं पूछते", "en": "No name asked" } },
+        { "icon": "globe", "title": { "hi": "IP सेव नहीं", "en": "IP not saved" } },
+        { "icon": "lock", "title": { "hi": "दोनों कोड अलग", "en": "Two separate codes" } }
+      ],
+      "notes": {
+        "hi": "सबसे बड़ा फ़ीचर। नागरिक के पास अलग कोड है और अधिकारी के पास अलग कोड। नागरिक का कोड सिर्फ़ स्क्रैम्बल रूप में रखा जाता है, इसलिए पुलिस भी उसे नहीं देख सकती।",
+        "en": "This is the biggest feature. The citizen and the officer hold different codes. The citizen’s code is stored only in scrambled form, so even the police cannot see it."
+      }
+    },
+    {
+      "id": "ai",
+      "theme": "tint",
+      "title": { "hi": "AI का सुझाव, अधिकारी का फ़ैसला", "en": "AI suggests, the officer decides" },
+      "subtitle": { "hi": "AI हर रिपोर्ट का आकलन जल्दी करने में मदद करता है", "en": "AI helps the officer assess every report faster" },
+      "steps": [
+        { "svg": "svg/ai-report-document.svg", "pill": { "hi": "विवरण + सबूत", "en": "Details + evidence" }, "title": { "hi": "रिपोर्ट आती है", "en": "A report comes in" }, "text": { "hi": "विवरण और सबूत के साथ", "en": "With details and evidence" } },
+        { "svg": "svg/ai-urgency-gauge.svg", "pill": { "hi": "तात्कालिकता: ऊँची", "en": "Urgency: High" }, "title": { "hi": "AI सुझाव देता है", "en": "AI suggests" }, "text": { "hi": "रिपोर्ट कितनी ज़रूरी लगती है", "en": "How urgent the report looks" } },
+        { "svg": "svg/ai-officer-decision.svg", "pill": { "hi": "अंतिम निर्णय", "en": "Final decision" }, "title": { "hi": "अधिकारी तय करता है", "en": "The officer decides" }, "text": { "hi": "सुझाव मानता है या बदलता है", "en": "Accepts or changes the suggestion" } }
+      ],
+      "statement": { "hi": "AI सिर्फ़ सुझाव देता है, अंतिम निर्णय हमेशा अधिकारी का", "en": "AI only suggests. The final decision is always the officer’s." },
+      "notes": {
+        "hi": "AI केवल सुझाव देता है। संवेदनशीलता और तात्कालिकता पर अंतिम निर्णय अधिकारी का ही रहता है। मीटर पर दिख रहा स्तर उदाहरण है।",
+        "en": "AI only suggests. The officer always makes the final decision on sensitivity and urgency. The level on the meter is an example."
+      }
+    },
+    {
+      "id": "realtime",
+      "theme": "light",
+      "title": { "hi": "सब कुछ रियल-टाइम", "en": "Everything in real time" },
+      "subtitle": { "hi": "कुछ भी होते ही अधिकारी को पता चलता है", "en": "Officers know as soon as something happens" },
+      "items": [
+        { "icon": "search", "title": { "hi": "रियल-टाइम निगरानी", "en": "Real-time monitoring" }, "text": { "hi": "हर रिपोर्ट एक लाइव डैशबोर्ड पर", "en": "Every report on one live dashboard" } },
+        { "icon": "zap", "title": { "hi": "रियल-टाइम अपडेट", "en": "Real-time updates" }, "text": { "hi": "स्थिति बदलते ही दिखती है", "en": "Status changes show straight away" } },
+        { "icon": "message-circle", "title": { "hi": "रियल-टाइम नोटिफ़िकेशन", "en": "Real-time notifications" }, "text": { "hi": "नई रिपोर्ट पर अधिकारी को सूचना", "en": "Officers are alerted to new reports" } }
+      ],
+      "toast": { "title": { "hi": "नई सूचना मिली", "en": "New tip received" }, "text": { "hi": "अभी, उदाहरण", "en": "Just now, example" } },
+      "photoAlt": { "hi": "चित्रण: अधिकारी स्क्रीन पर गुमनाम सूचना देखते हुए", "en": "Illustration: an officer looks at an anonymous tip on a screen" },
+      "notes": {
+        "hi": "नई रिपोर्ट आते ही खुले डैशबोर्ड पर सूचना दिखती है और स्थिति बदलते ही अपडेट हो जाती है। दाईं ओर की तस्वीर चित्रण है, असली डैशबोर्ड नहीं।",
+        "en": "A new report shows on the open dashboard at once, and status changes update straight away. The picture on the right is an illustration, not the real dashboard."
+      }
+    },
+    {
+      "id": "control",
+      "theme": "dark",
+      "title": { "hi": "केंद्रीय नियंत्रण", "en": "Central control" },
+      "subtitle": { "hi": "हर रिपोर्ट देखने, सौंपने और ट्रैक करने की एक जगह", "en": "One place to see, assign and follow every report" },
+      "items": [
+        { "icon": "settings", "title": { "hi": "सभी रिपोर्ट एक जगह", "en": "All reports in one place" }, "text": { "hi": "सीनियर एडमिन को सब दिखता है", "en": "Senior admins see everything" } },
+        { "icon": "send", "title": { "hi": "सही थाने को आवंटन", "en": "Sent to the right station" }, "text": { "hi": "संबंधित थाने या इकाई को", "en": "To the right station or unit" } },
+        { "icon": "lock", "title": { "hi": "सिर्फ़ अपनी रिपोर्ट", "en": "Only their own reports" }, "text": { "hi": "थाना सिर्फ़ सौंपी गई रिपोर्ट खोलता है", "en": "A station opens only what it is assigned" } }
+      ],
+      "hub": { "hi": "सीनियर एडमिन", "en": "Senior Admin" },
+      "nodes": [
+        { "hi": "थाना 1", "en": "Station 1" },
+        { "hi": "थाना 2", "en": "Station 2" },
+        { "hi": "थाना 3", "en": "Station 3" },
+        { "hi": "विशेष इकाई", "en": "Special unit" },
+        { "hi": "थाना 4", "en": "Station 4" },
+        { "hi": "थाना 5", "en": "Station 5" }
+      ],
+      "notes": {
+        "hi": "सीनियर एडमिन को पूरी तस्वीर दिखती है और वही रिपोर्ट सही थाने या विशेष इकाई को सौंपते हैं। थानों के नंबर उदाहरण हैं।",
+        "en": "The senior admin sees the full picture and assigns each report to the right station or special unit. The station numbers are examples."
+      }
+    },
+    {
+      "id": "audit",
+      "theme": "light",
+      "title": { "hi": "पूरा ऑडिट", "en": "Complete audit" },
+      "subtitle": { "hi": "हर कार्रवाई का रिकॉर्ड: किसने, क्या और कब", "en": "Every action leaves a record: who, what and when" },
+      "timeline": [
+        { "icon": "message-circle", "time": "10:30", "title": { "hi": "सूचना दर्ज हुई", "en": "Tip submitted" }, "who": { "hi": "नागरिक", "en": "Citizen" } },
+        { "icon": "search", "time": "10:42", "title": { "hi": "रिपोर्ट खोली", "en": "Report opened" }, "who": { "hi": "सीनियर एडमिन", "en": "Senior Admin" } },
+        { "icon": "send", "time": "10:50", "title": { "hi": "थाने को भेजी", "en": "Sent to station" }, "who": { "hi": "सीनियर एडमिन", "en": "Senior Admin" } },
+        { "icon": "briefcase", "time": "11:15", "title": { "hi": "कार्रवाई शुरू", "en": "Action started" }, "who": { "hi": "थाना 1", "en": "Station 1" } },
+        { "icon": "circle-check", "time": "16:20", "title": { "hi": "रिपोर्ट बंद", "en": "Report closed" }, "who": { "hi": "थाना 1", "en": "Station 1" } }
+      ],
+      "caption": { "hi": "एक रिपोर्ट का उदाहरण", "en": "Example of one report" },
+      "facts": [
+        { "icon": "users", "title": { "hi": "किसने किया", "en": "Who did it" }, "text": { "hi": "अधिकारी का नाम और पद", "en": "Officer name and rank" } },
+        { "icon": "briefcase", "title": { "hi": "क्या किया", "en": "What was done" }, "text": { "hi": "खोली, भेजी या बदली", "en": "Opened, sent or changed" } },
+        { "icon": "clock", "title": { "hi": "कब किया", "en": "When" }, "text": { "hi": "तारीख़ और समय", "en": "Date and time" } },
+        { "icon": "key-round", "title": { "hi": "कब लॉगिन", "en": "Sign-ins" }, "text": { "hi": "लॉगिन और लॉगआउट", "en": "Login and logout" } }
+      ],
+      "notes": {
+        "hi": "हर अधिकारी का अलग लॉगिन है, इसलिए हर कार्रवाई एक व्यक्ति से जुड़ती है। ऊपर का समय और घटनाएँ उदाहरण हैं।",
+        "en": "Every officer has a separate login, so each action is tied to one person. The times and events shown are examples."
+      }
+    },
+    {
+      "id": "progress",
+      "theme": "dark",
+      "title": { "hi": "अंतिम चरण का काम", "en": "In the final stage" },
+      "subtitle": { "hi": "दो फ़ीचर जिन पर अभी काम पूरा हो रहा है", "en": "Two features being finished now" },
+      "status": { "hi": "काम जारी", "en": "In progress" },
+      "photoAnalysis": {
+        "title": { "hi": "AI से फ़ोटो विश्लेषण", "en": "AI photo analysis" },
+        "text": { "hi": "AI रिपोर्ट के साथ आई फ़ोटो देखकर अधिकारी को बताता है कि उसमें क्या है", "en": "AI looks at the photos sent with a report and helps the officer see what is in them" },
+        "labels": [ { "hi": "पैकेट", "en": "Packet" }, { "hi": "वाहन", "en": "Vehicle" } ],
+        "alt": { "hi": "चित्रण: नागरिक फ़ोन से फ़ोटो लेते हुए", "en": "Illustration: a citizen takes a photo on a phone" }
+      },
+      "duplicates": {
+        "title": { "hi": "डुप्लीकेट की पहचान", "en": "Duplicate detection" },
+        "text": { "hi": "एक ही मामले की दोहराई गई रिपोर्ट ढूँढता है, ताकि काम दो बार न हो", "en": "Finds repeated reports about the same matter so that work is not done twice" },
+        "reportA": { "hi": "रिपोर्ट A", "en": "Report A" },
+        "reportB": { "hi": "रिपोर्ट B", "en": "Report B" }
+      },
+      "notes": {
+        "hi": "ये दोनों फ़ीचर अभी लाइव नहीं हैं। इन पर अंतिम चरण का काम चल रहा है। तस्वीरें और निशान केवल समझाने के लिए हैं।",
+        "en": "These two features are not live yet. They are in the final stage of work. The pictures and markers are only for explanation."
+      }
+    },
+    {
+      "id": "thanks",
+      "theme": "violet-photo",
+      "title": { "hi": "धन्यवाद", "en": "Thank you" },
+      "statement": { "hi": "आपकी सूचना, सुरक्षित इंदौर", "en": "Your information, a safer Indore" },
+      "tagline": { "hi": "ड्रग्स मुक्त इंदौर, सुरक्षित भविष्य की ओर", "en": "A drug-free Indore, towards a safer future" },
+      "qrText": { "hi": "स्कैन करके वेबसाइट खोलें", "en": "Scan to open the website" },
+      "qrAlt": { "hi": "suraag.online का QR कोड", "en": "QR code for suraag.online" },
+      "notes": {
+        "hi": "धन्यवाद सर। QR कोड स्कैन करके वेबसाइट सीधे मोबाइल पर देखी जा सकती है।",
+        "en": "Thank you, sir. Scan the QR code to open the website on your phone."
+      }
+    }
+  ]
+}
