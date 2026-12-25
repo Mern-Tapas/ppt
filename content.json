@@ -188,6 +188,57 @@
       }
     },
     {
+      "id": "features",
+      "theme": "violet",
+      "title": {"hi": "सुराग की 12 मुख्य विशेषताएँ", "en": "12 key features of Suraag"},
+      "subtitle": {"hi": "इंदौर पुलिस के लिए नशे से जुड़ी गोपनीय सूचना का पोर्टल", "en": "A portal for confidential drug information, for Indore Police"},
+      "items": [
+        {"title": {"hi": "पहचान बताए बिना सूचना", "en": "Tips without identity"}, "text": {"hi": "नाम, लॉगिन या OTP की ज़रूरत नहीं; मोबाइल नंबर देना वैकल्पिक", "en": "No name, login or OTP needed; the mobile number is optional"}},
+        {"title": {"hi": "दो अलग रेफ़रेंस नंबर", "en": "Two reference numbers"}, "text": {"hi": "एक ही रिपोर्ट के लिए नागरिक और पुलिस के पास अलग-अलग नंबर", "en": "Citizen and police hold different numbers for the same report"}},
+        {"title": {"hi": "मोबाइल नंबर पर नियंत्रण", "en": "Control over the number"}, "text": {"hi": "नंबर मिले, तब भी थाने को भेजना है या नहीं, यह सीनियर एडमिन तय करता है", "en": "Even if given, the senior admin decides whether the station gets it"}},
+        {"title": {"hi": "AI आधारित सुझाव", "en": "AI-based suggestions"}, "text": {"hi": "गंभीरता और तात्कालिकता का सुझाव, अंतिम निर्णय अधिकारी का", "en": "Suggests severity and urgency; the officer makes the final decision"}},
+        {"title": {"hi": "फ़ोटो, वीडियो, ऑडियो सबूत", "en": "Photo, video, audio proof"}, "text": {"hi": "नागरिक मोबाइल से ही 250 MB तक के सबूत भेज सकता है", "en": "Citizens can send up to 250 MB of evidence from a phone"}},
+        {"title": {"hi": "केंद्रीय नियंत्रण, सही आवंटन", "en": "Central control, right station"}, "text": {"hi": "हर सूचना पहले सीनियर एडमिन के पास, फिर सही थाने या यूनिट को", "en": "Every tip goes to the senior admin first, then to the right station or unit"}},
+        {"title": {"hi": "पूरे प्रदेश तक विस्तार की योजना", "en": "Plan for all of Madhya Pradesh"}, "text": {"hi": "शुरुआत इंदौर से, आगे मध्य प्रदेश के दूसरे ज़िलों तक ले जाना", "en": "Starts in Indore, with a plan to reach the other districts"}},
+        {"title": {"hi": "रियल-टाइम सूचना, रिमाइंडर", "en": "Real-time alerts, reminders"}, "text": {"hi": "डैशबोर्ड और ईमेल पर सूचना; 3 घंटे न देखने पर सीनियर एडमिन को रिमाइंडर", "en": "Dashboard and email alerts; the senior admin is reminded after 3 unseen hours"}},
+        {"title": {"hi": "पूरा ऑडिट रिकॉर्ड", "en": "Complete audit record"}, "text": {"hi": "हर अधिकारी का अलग लॉगिन; लॉगिन, लॉगआउट और हर कार्रवाई दर्ज", "en": "Separate login for each officer; sign-ins and every action recorded"}},
+        {"title": {"hi": "3 चरणों में आसान ट्रैकिंग", "en": "Easy tracking in 3 steps"}, "text": {"hi": "नागरिक अपने नंबर से स्थिति देखे: प्राप्त हुई, कार्रवाई जारी, बंद", "en": "Citizens check with their number: received, in progress, closed"}},
+        {"title": {"hi": "डुप्लीकेट, AI फ़ोटो की पहचान", "en": "Duplicates and AI photos"}, "text": {"hi": "दोहराई गई सूचना और AI से बनी संभावित फ़ोटो पर अलर्ट", "en": "Alerts on repeated tips and possibly AI-generated photos"}, "status": {"hi": "(विकासाधीन)", "en": "(in development)"}},
+        {"title": {"hi": "तीन भाषाएँ, मोबाइल पर आसान", "en": "Three languages, easy on mobile"}, "text": {"hi": "हिंदी, English और Hinglish; मुख्य रूप से मोबाइल के लिए बना", "en": "Hindi, English and Hinglish; built mainly for mobile"}}
+      ],
+      "notes": {
+        "hi": "ये सुराग की 12 मुख्य विशेषताएँ हैं। दो बातें अभी आगे की हैं: पूरे मध्य प्रदेश तक विस्तार की योजना है, और डुप्लीकेट व AI फ़ोटो की पहचान पर काम चल रहा है।",
+        "en": "These are the 12 key features of Suraag. Two of them are still ahead: reaching all of Madhya Pradesh is a plan, and detection of duplicates and AI photos is in development."
+      }
+    },
+    {
+      "id": "sides",
+      "theme": "light",
+      "title": {"hi": "सुराग किसके लिए क्या करता है", "en": "What Suraag does for whom"},
+      "reporter": {
+        "label": {"hi": "सूचना देने वाला (रिपोर्टर)", "en": "The person giving the tip"},
+        "items": [
+          {"icon": "lock", "title": {"hi": "पहचान बताना ज़रूरी नहीं", "en": "No need to reveal identity"}, "text": {"hi": "नाम, लॉगिन या OTP नहीं, मोबाइल नंबर वैकल्पिक", "en": "No name, login or OTP; mobile number optional"}},
+          {"icon": "camera", "title": {"hi": "आसानी से सबूत भेजें", "en": "Send evidence easily"}, "text": {"hi": "फ़ोटो, वीडियो और ऑडियो, 250 MB तक", "en": "Photo, video and audio, up to 250 MB"}},
+          {"icon": "search", "title": {"hi": "3 चरणों में ट्रैकिंग", "en": "Tracking in 3 steps"}, "text": {"hi": "प्राप्त हुई, कार्रवाई जारी, बंद", "en": "Received, in progress, closed"}},
+          {"icon": "globe", "title": {"hi": "अपनी भाषा में रिपोर्ट", "en": "Report in your own language"}, "text": {"hi": "हिंदी, English और Hinglish, मोबाइल पर आसान", "en": "Hindi, English and Hinglish, easy on mobile"}}
+        ]
+      },
+      "officer": {
+        "label": {"hi": "सुराग संभालने वाला अधिकारी", "en": "The officer handling Suraag"},
+        "items": [
+          {"icon": "gauge", "title": {"hi": "AI आधारित सुझाव", "en": "AI-based suggestions"}, "text": {"hi": "गंभीरता और तात्कालिकता का सुझाव, अंतिम निर्णय अधिकारी का", "en": "Suggests severity and urgency; the final decision is the officer’s"}},
+          {"icon": "send", "title": {"hi": "सही थाने को आवंटन", "en": "Sent to the right station"}, "text": {"hi": "एक ही जगह से सही थाने या यूनिट को रिपोर्ट भेजना", "en": "Reports go to the right station or unit from one place"}},
+          {"icon": "bell", "title": {"hi": "तुरंत सूचना और रिमाइंडर", "en": "Instant alerts and reminders"}, "text": {"hi": "डैशबोर्ड और ईमेल पर सूचना, 3 घंटे तक न देखने पर रिमाइंडर", "en": "Alerts on dashboard and email, a reminder after 3 unseen hours"}},
+          {"icon": "clipboard-list", "title": {"hi": "पूरा ऑडिट रिकॉर्ड", "en": "Complete audit record"}, "text": {"hi": "हर अधिकारी का अलग लॉगिन, हर कार्रवाई दर्ज", "en": "Separate login for each officer, every action recorded"}}
+        ]
+      },
+      "notes": {
+        "hi": "बाईं ओर वह है जो सूचना देने वाले को मिलता है: गोपनीयता और आसानी। दाईं ओर वह है जो अधिकारी को मिलता है: सुझाव, आवंटन, समय पर सूचना और पूरा रिकॉर्ड।",
+        "en": "On the left is what the person giving the tip gets: privacy and ease. On the right is what the officer gets: suggestions, allocation, timely alerts and a complete record."
+      }
+    },
+    {
       "id": "thanks",
       "theme": "violet-photo",
       "title": { "hi": "धन्यवाद", "en": "Thank you" },

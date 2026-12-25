@@ -10,9 +10,11 @@ import Realtime from "./06-realtime";
 import Control from "./07-control";
 import Audit from "./08-audit";
 import Progress from "./09-progress";
-import Thanks from "./10-thanks";
+import Features from "./10-features";
+import Sides from "./11-sides";
+import Thanks from "./12-thanks";
 
-/** The deck, in order. `memo`: a key press renders the two slides that change, not all ten. */
+/** The deck, in order. `memo`: a key press renders the two slides that change, not all twelve. */
 export const slides: { id: SlideId; Slide: ComponentType<SlideProps> }[] = [
   { id: "cover", Slide: memo(Cover) },
   { id: "what", Slide: memo(What) },
@@ -23,5 +25,7 @@ export const slides: { id: SlideId; Slide: ComponentType<SlideProps> }[] = [
   { id: "control", Slide: memo(Control) },
   { id: "audit", Slide: memo(Audit) },
   { id: "progress", Slide: memo(Progress) },
+  { id: "features", Slide: memo(Features) },
+  { id: "sides", Slide: memo(Sides) },
   { id: "thanks", Slide: memo(Thanks) },
 ];

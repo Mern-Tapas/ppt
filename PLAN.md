@@ -10,7 +10,7 @@ The project lives in this folder, next to `content.json`. `reference/` and `asse
 
 ## Architecture decisions
 
-- All 10 slides stay mounted; inactive ones are `visibility: hidden`. This gives preloaded pictures, instant navigation and one timeline per slide.
+- All 12 slides stay mounted; inactive ones are `visibility: hidden`. This gives preloaded pictures, instant navigation and one timeline per slide.
 - JSX always renders the **final** state. GSAP only supplies start states (`from` / `fromTo`). So reduced motion, the overview and no-JS all show a correct slide without extra code.
 - A slide has a `phase`: `idle` (hidden, timeline at 0), `active` (plays), `leaving` (entrance jumps to its end, loops stop, then the transition runs), `still` (overview thumbnail, no motion at all).
 - Transition: `[data-bg]` cross-fades and `[data-content]` moves 60px and fades. Backgrounds do not move, so no edge shows. Footer and number chip sit on the deck, not in the slide, so they never jump.

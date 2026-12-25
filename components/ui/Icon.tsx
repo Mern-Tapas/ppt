@@ -1,14 +1,18 @@
 import {
-  BookOpen, Briefcase, CircleCheck, Clock, Globe, KeyRound, Lock, MessageCircle, Search, Send, Settings, Users, Zap,
+  Bell, BookOpen, Briefcase, Camera, CircleCheck, ClipboardList, Clock, Gauge, Globe, KeyRound, Lock, MessageCircle, Search, Send, Settings, Users, Zap,
   type LucideIcon,
 } from "lucide-react";
 import type { CSSProperties } from "react";
 
 const icons: Record<string, LucideIcon> = {
+  bell: Bell,
   "book-open": BookOpen,
   briefcase: Briefcase,
+  camera: Camera,
   "circle-check": CircleCheck,
+  "clipboard-list": ClipboardList,
   clock: Clock,
+  gauge: Gauge,
   globe: Globe,
   "key-round": KeyRound,
   lock: Lock,

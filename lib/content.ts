@@ -31,6 +31,8 @@ export type SlideContent = {
     photoAnalysis: { title: Text; text: Text; labels: Text[]; alt: Text };
     duplicates: { title: Text; text: Text; reportA: Text; reportB: Text };
   };
+  features: Base & { subtitle: Text; items: { title: Text; text: Text; status?: Text }[] };
+  sides: Base & { reporter: { label: Text; items: Item[] }; officer: { label: Text; items: Item[] } };
   thanks: Base & { statement: Text; tagline: Text; qrText: Text; qrAlt: Text };
 };
 
@@ -64,6 +66,8 @@ const realtime: SlideContent["realtime"] = slide("realtime");
 const control: SlideContent["control"] = slide("control");
 const audit: SlideContent["audit"] = slide("audit");
 const progress: SlideContent["progress"] = slide("progress");
+const features: SlideContent["features"] = slide("features");
+const sides: SlideContent["sides"] = slide("sides");
 const thanks: SlideContent["thanks"] = slide("thanks");
 
-export const content: SlideContent = { cover, what, changes, anonymity, ai, realtime, control, audit, progress, thanks };
+export const content: SlideContent = { cover, what, changes, anonymity, ai, realtime, control, audit, progress, features, sides, thanks };

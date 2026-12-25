@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 
 const fade = { initial: { opacity: 0 }, animate: { opacity: 1 }, exit: { opacity: 0 }, transition: { duration: 0.25 } };
 
-/** Chip at the top right, on slides 2 to 10. */
+/** Chip at the top right, on every slide but the cover. */
 export function PageNumber({ index, theme }: { index: number; theme: string }) {
   const white = theme.startsWith("violet");
   return (

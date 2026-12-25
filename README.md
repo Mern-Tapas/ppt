@@ -1,6 +1,6 @@
 # Suraag presentation
 
-A 10-slide presentation website in Hindi and English, drawn on a fixed 1920×1080 stage. Built with Next.js, GSAP and Motion. The finished site is static and needs no internet.
+A 12-slide presentation website in Hindi and English, drawn on a fixed 1920×1080 stage. Built with Next.js, GSAP and Motion. The finished site is static and needs no internet.
 
 ## Install, run, build
 
