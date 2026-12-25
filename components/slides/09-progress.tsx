@@ -12,7 +12,7 @@ import { ui } from "@/lib/ui-text";
 
 const slide = content.progress;
 const { photoAnalysis, duplicates } = slide;
-const [packet, vehicle] = photoAnalysis.labels as [Text, Text];
+const [packet, vehicle, generated] = photoAnalysis.labels as [Text, Text, Text];
 
 /** The same thing in both photos: grey shirt, packet, maroon shirt. Coordinates on the card. */
 const MATCHES = [
@@ -47,6 +47,9 @@ export default function Progress({ phase }: SlideProps) {
         .from(q(`[data-a=${name}-label]`), enter({ y: 0, duration: 0.3 }), at);
     }
 
+    // The question about the whole photo comes once the line has passed over it.
+    tl.from(q("[data-a=generated-label]"), enter({ y: 0, x: -16, duration: 0.35 }), SCAN.start + SCAN.duration);
+
     tl.from(q("[data-a=report-a]"), { opacity: 0, x: -200, rotation: 0, duration: 0.7, ease: "power3.out" }, 0.45)
       .from(q("[data-a=report-b]"), { opacity: 0, x: 200, rotation: 0, duration: 0.7, ease: "power3.out" }, 0.45)
       .from(q("[data-a=match-dot]"), { opacity: 0, scale: 0.3, transformOrigin: "50% 50%", duration: 0.25, stagger: 0.04 }, 1.1)
@@ -80,6 +83,7 @@ export default function Progress({ phase }: SlideProps) {
         <Pill a="packet-label" tone="amber" className="absolute" style={{ left: 474, top: 138 }}><T t={packet} /></Pill>
         {/* Right-aligned with its box, so the longer English word grows inwards. */}
         <Pill a="vehicle-label" tone="white" className="absolute" style={{ right: 24, top: 174 }}><T t={vehicle} /></Pill>
+        <Pill a="generated-label" tone="white" className="absolute" style={{ left: 40, top: 40 }}><T t={generated} /></Pill>
         <Feature title={photoAnalysis.title} text={photoAnalysis.text} />
       </Card>
 

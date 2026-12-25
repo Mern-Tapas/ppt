@@ -172,8 +172,8 @@
       "status": { "hi": "काम जारी", "en": "In progress" },
       "photoAnalysis": {
         "title": { "hi": "AI से फ़ोटो विश्लेषण", "en": "AI photo analysis" },
-        "text": { "hi": "AI रिपोर्ट के साथ आई फ़ोटो देखकर अधिकारी को बताता है कि उसमें क्या है", "en": "AI looks at the photos sent with a report and helps the officer see what is in them" },
-        "labels": [ { "hi": "पैकेट", "en": "Packet" }, { "hi": "वाहन", "en": "Vehicle" } ],
+        "text": { "hi": "AI फ़ोटो देखकर अधिकारी को बताता है कि उसमें क्या है, और यह भी कि फ़ोटो AI-जनरेटेड तो नहीं है", "en": "AI looks at the photos sent with a report and helps the officer see what is in them, and whether they are AI-generated" },
+        "labels": [ { "hi": "पैकेट", "en": "Packet" }, { "hi": "वाहन", "en": "Vehicle" }, { "hi": "AI-जनरेटेड फ़ोटो?", "en": "AI-generated photo?" } ],
         "alt": { "hi": "चित्रण: नागरिक फ़ोन से फ़ोटो लेते हुए", "en": "Illustration: a citizen takes a photo on a phone" }
       },
       "duplicates": {
@@ -183,8 +183,8 @@
         "reportB": { "hi": "रिपोर्ट B", "en": "Report B" }
       },
       "notes": {
-        "hi": "ये दोनों फ़ीचर अभी लाइव नहीं हैं। इन पर अंतिम चरण का काम चल रहा है। तस्वीरें और निशान केवल समझाने के लिए हैं।",
-        "en": "These two features are not live yet. They are in the final stage of work. The pictures and markers are only for explanation."
+        "hi": "ये दोनों फ़ीचर अभी लाइव नहीं हैं। इन पर अंतिम चरण का काम चल रहा है। फ़ोटो विश्लेषण यह भी बताएगा कि फ़ोटो AI-जनरेटेड तो नहीं है। तस्वीरें और निशान केवल समझाने के लिए हैं।",
+        "en": "These two features are not live yet. They are in the final stage of work. The photo analysis will also tell whether a photo is AI-generated. The pictures and markers are only for explanation."
       }
     },
     {
