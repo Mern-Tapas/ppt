@@ -50,18 +50,19 @@
     {
       "id": "changes",
       "theme": "light",
-      "title": { "hi": "सर के बताए 6 बदलाव", "en": "6 changes suggested by sir" },
+      "title": { "hi": "सर के बताए 7 बदलाव", "en": "7 changes suggested by sir" },
       "items": [
         { "number": 1, "title": { "hi": "नाम फ़ाइनल", "en": "Name is final" }, "image": "screens/website-header.png", "alt": { "hi": "सुराग का नाम, लोगो और पूरा नाम", "en": "Suraag name, logo and full form" } },
-        { "number": 2, "title": { "hi": "अनिवार्य सवाल पर निशान", "en": "Mandatory questions are marked" }, "text": { "hi": "रिपोर्ट फ़ॉर्म में लाल स्टार", "en": "A red star in the report form" }, "image": "screens/report-form-place.jpg", "alt": { "hi": "रिपोर्ट फ़ॉर्म के दो सवाल: थाना क्षेत्र बिना स्टार, सही जगह लाल स्टार के साथ", "en": "Two report form questions: police station area without a star, exact place with a red star" } },
+        { "number": 2, "title": { "hi": "पुलिस स्टेशन चुनना वैकल्पिक", "en": "Choosing a police station is optional" }, "text": { "hi": "इस सवाल पर लाल स्टार नहीं", "en": "No red star here" }, "image": "screens/report-form-station.jpg", "alt": { "hi": "पुलिस स्टेशन क्षेत्र का सवाल, बिना लाल स्टार के", "en": "Police station area question without a red star" } },
         { "number": 3, "title": { "hi": "ट्रैकिंग में 3 पॉइंट", "en": "3 points in tracking" }, "text": { "hi": "मिली, कार्रवाई जारी, बंद", "en": "Received, In progress, Closed" }, "image": "screens/tracking-3-points.png", "alt": { "hi": "रिपोर्ट ट्रैकिंग के तीन पॉइंट", "en": "Report tracking with three points" } },
-        { "number": 4, "title": { "hi": "संपर्क नंबर वैकल्पिक", "en": "Contact number is optional" }, "text": { "hi": "सूचना देने के लिए नंबर देना ज़रूरी नहीं", "en": "A number is not required to send a tip" } },
-        { "number": 5, "title": { "hi": "नंबर भेजना अब वैकल्पिक", "en": "Sending the number is optional" }, "text": { "hi": "सीनियर एडमिन न चाहें तो मोबाइल नंबर आगे पुलिस स्टेशन को नहीं जाएगा", "en": "If the senior admin does not want to, the mobile number is not sent on to the police station" } },
-        { "number": 6, "title": { "hi": "EXIF डेटा फ़ीचर हटाया", "en": "EXIF data feature removed" }, "text": { "hi": "यूज़र के अपलोड किए मीडिया से हटाया गया", "en": "Removed from media uploaded by the user" } }
+        { "number": 4, "title": { "hi": "अनिवार्य निशान लगाया", "en": "Mandatory sign added" }, "text": { "hi": "रिपोर्ट फ़ॉर्म में लाल स्टार", "en": "A red star in the report form" }, "image": "screens/report-form-place.jpg", "alt": { "hi": "सही जगह या लैंडमार्क का सवाल, लाल स्टार के साथ", "en": "Exact place or landmark question with a red star" } },
+        { "number": 5, "title": { "hi": "संपर्क नंबर वैकल्पिक", "en": "Contact number is optional" }, "text": { "hi": "सूचना देने के लिए नंबर देना ज़रूरी नहीं", "en": "A number is not required to send a tip" } },
+        { "number": 6, "title": { "hi": "नंबर भेजना अब वैकल्पिक", "en": "Sending the number is optional" }, "text": { "hi": "सीनियर एडमिन न चाहें तो मोबाइल नंबर आगे पुलिस स्टेशन को नहीं जाएगा", "en": "If the senior admin does not want to, the mobile number is not sent on to the police station" } },
+        { "number": 7, "title": { "hi": "EXIF डेटा फ़ीचर हटाया", "en": "EXIF data feature removed" }, "text": { "hi": "यूज़र के अपलोड किए मीडिया से हटाया गया", "en": "Removed from media uploaded by the user" } }
       ],
       "notes": {
-        "hi": "ये छहों बदलाव सर ने बताए थे। मोबाइल नंबर देना नागरिक के लिए वैकल्पिक है; दिया भी हो, तो उसे आगे पुलिस स्टेशन को भेजना है या नहीं, यह सीनियर एडमिन तय करते हैं।",
-        "en": "Sir suggested all six changes. Giving a mobile number is optional for the citizen. Even when it is given, the senior admin decides whether to send it on to the police station."
+        "hi": "ये सातों बदलाव सर ने बताए थे। पुलिस स्टेशन चुनना वैकल्पिक है; जो सवाल अनिवार्य हैं, उन पर लाल स्टार है। मोबाइल नंबर देना नागरिक के लिए वैकल्पिक है; दिया भी हो, तो उसे आगे पुलिस स्टेशन को भेजना है या नहीं, यह सीनियर एडमिन तय करते हैं।",
+        "en": "Sir suggested all seven changes. Choosing a police station is optional; the mandatory questions have a red star. Giving a mobile number is optional for the citizen. Even when it is given, the senior admin decides whether to send it on to the police station."
       }
     },
     {

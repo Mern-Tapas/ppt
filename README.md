@@ -68,7 +68,7 @@ Put the new file in `public/assets/` with the **same name and type**, then build
 | `photos/report-a.jpg` (also on slides 3 and 5), `photos/report-b.jpg` | 600 × 400 |
 | `screens/website-home.jpg` | 1452 × 823 |
 | `screens/website-report-mobile.jpg` | 489 × 980 |
-| `screens/report-form-place.jpg` | 726 × 240 |
+| `screens/report-form-station.jpg`, `screens/report-form-place.jpg` | 580 × 240 |
 | `screens/tracking-3-points.png` | 640 × 242 |
 | `screens/website-header.png` | 370 × 65 |
 

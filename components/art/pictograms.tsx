@@ -72,7 +72,7 @@ const Fir = () => (
 /** Keyed by the icon names of slide 2 in content.json */
 export const pictograms: Record<string, () => ReactNode> = { users: Direct, globe: Languages, "book-open": Fir };
 
-/** Card 4: the number is wiped out of the form field, and the empty field is still accepted. */
+/** Card 5: the number is wiped out of the form field, and the empty field is still accepted. */
 export function EmptyField() {
   return (
     <svg aria-hidden width="464" height="112" viewBox="0 0 464 112" fill="none">
@@ -90,7 +90,7 @@ export function EmptyField() {
   );
 }
 
-/** Card 5: the number stops at the senior admin's switch and does not reach the station. */
+/** Card 6: the number stops at the senior admin's switch and does not reach the station. */
 export function NumberSwitch() {
   return (
     <svg aria-hidden width="496" height="112" viewBox="0 0 496 112" fill="none">
