@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import { Guilloche } from "@/components/art/Guilloche";
 import { SlideFrame } from "@/components/deck/SlideFrame";
 import { Img } from "@/components/ui/Img";
 import { content, meta } from "@/lib/content";
@@ -14,13 +15,15 @@ const CORNERS = ["M8 90 V8 H90", "M496 8 H578 V90", "M8 662 V744 H90", "M578 662
 export default function Thanks({ phase }: SlideProps) {
   const root = useRef<HTMLElement>(null);
 
-  useSlideMotion(root, phase, (tl, _loops, q) => {
+  useSlideMotion(root, phase, (tl, loops, q) => {
     zoomPhoto(tl, q("[data-a=photo]"));
     tl.from(q("[data-a=logo]"), enter(), 0)
       .from(q("[data-a=word]"), { yPercent: 110, duration: 0.7, ease: "power3.out" }, 0.15)
       .from(q("[data-a=line]"), enter({ stagger: 0.12 }), 0.45)
       .from(q("[data-a=corner]"), { strokeDashoffset: 171, duration: 0.55, ease: "power2.out" }, 0.3)
-      .from(q("[data-a=qr]"), { opacity: 0, duration: 0.45, ease: "power1.out" }, 0.7); // opacity only: people scan this
+      .from(q("[data-a=qr]"), { opacity: 0, duration: 0.45, ease: "power1.out" }, 0.7) // opacity only: people scan this
+      .from(q("[data-a=rosette]"), { opacity: 0, scale: 0.7, duration: 1.2, ease: "power2.out" }, 0.2);
+    loops.to(q("[data-a=rosette]"), { rotation: 360, duration: 240, ease: "none", repeat: -1 });
   });
 
   return (
@@ -29,9 +32,12 @@ export default function Thanks({ phase }: SlideProps) {
       id="thanks"
       phase={phase}
       backdrop={
-        <div data-a="photo" className="absolute left-0 top-0">
-          <Img src="photos/thanks-background.jpg" alt="" width={1920} height={976} />
-        </div>
+        <>
+          <div data-a="photo" className="absolute left-0 top-0">
+            <Img src="photos/thanks-background.jpg" alt="" width={1920} height={976} />
+          </div>
+          <Guilloche a="rosette" x={1515} y={488} size={1300} color="#C6A9FF" opacity={0.28} />
+        </>
       }
     >
       <div data-a="logo" className="absolute" style={{ left: 112, top: 92 }}>

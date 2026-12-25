@@ -1,5 +1,5 @@
 import {
-  BookOpen, Briefcase, CircleCheck, Clock, Globe, KeyRound, Lock, MessageCircle, Search, Send, Settings, TriangleAlert, Users, Zap,
+  BookOpen, Briefcase, CircleCheck, Clock, Globe, KeyRound, Lock, MessageCircle, Search, Send, Settings, Users, Zap,
   type LucideIcon,
 } from "lucide-react";
 import type { CSSProperties } from "react";
@@ -16,7 +16,6 @@ const icons: Record<string, LucideIcon> = {
   search: Search,
   send: Send,
   settings: Settings,
-  "triangle-alert": TriangleAlert,
   users: Users,
   zap: Zap,
 };

@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, type ReactNode } from "react";
+import { Guilloche } from "@/components/art/Guilloche";
 import { SlideFrame } from "@/components/deck/SlideFrame";
 import { Card } from "@/components/ui/Card";
 import { IconTile } from "@/components/ui/IconTile";
@@ -40,18 +41,25 @@ function Code({ code, color }: { code: string; color?: string }) {
   );
 }
 
-function Person({ icon, who, code, color }: { icon: ReactNode; who: { label: Text; text: Text }; code: string; color?: string }) {
+/** Who on top, code below the tear line: a slip for the citizen, a record for the officer. */
+function Person({ icon, who, code, color, tear }: { icon: ReactNode; who: { label: Text; text: Text }; code: string; color?: string; tear: string }) {
   return (
     <>
-      {icon}
-      <div className="words" style={{ marginTop: 18 }}>
-        <p className="body"><T t={who.label} /></p>
+      <div className="line" style={{ height: 198, padding: "0 48px" }}>
+        {icon}
+        <p className="body" style={{ fontSize: 33, fontWeight: 500 }}><T t={who.label} /></p>
+      </div>
+      <div style={{ margin: "0 34px", borderTop: `4px dashed ${tear}` }} />
+      <div className="words" style={{ padding: "18px 48px 0" }}>
         <Code code={code} color={color} />
-        <p className="cap"><T t={who.text} /></p>
+        <p className="body" style={{ marginTop: 6 }}><T t={who.text} /></p>
       </div>
     </>
   );
 }
+
+/** Half-round notches on both sides at the tear line. */
+const NOTCH = "radial-gradient(circle 20px at 0 200px, #0000 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 20px at 100% 200px, #0000 98%, #000) right / 51% 100% no-repeat";
 
 const dash = { stroke: "#C6A9FF", strokeWidth: 6, strokeDasharray: "12 10" };
 
@@ -67,23 +75,30 @@ export default function Anonymity({ phase }: SlideProps) {
       .fromTo(q("[data-a=dash-right]"), { clipPath: "inset(0% 0% 0% 100%)" }, { ...draw }, 0.4)
       .from(q("[data-a=shield]"), { opacity: 0, scale: 0.7, duration: 0.5, ease: "power3.out" }, 0.6)
       .from(q("[data-a=shackle]"), { y: -14, duration: 0.25, ease: "power2.in" }, 1)
-      .from(q("[data-a=chip]"), enter({ stagger: 0.1 }), 1.2);
+      .from(q("[data-a=ping]"), { opacity: 0.9, scale: 0.55, transformOrigin: "50% 50%", duration: 0.9, ease: "power2.out", stagger: 0.12 }, 1.2)
+      .from(q("[data-a=rosette]"), { opacity: 0, scale: 0.7, duration: 1.2, ease: "power2.out" }, 0.1)
+      .from(q("[data-a=chip]"), enter({ stagger: 0.1 }), 1.1)
+      // "No login, no name, no IP": each icon is struck out.
+      .from(q("[data-a=strike]"), { strokeDashoffset: 1.02, duration: 0.3, ease: "power2.inOut", stagger: 0.12 }, 1.75);
     for (const el of q("[data-a=code]") as HTMLElement[]) {
       tl.fromTo(scrambled(el, el.dataset.code ?? ""), { p: 0 }, { p: 1, duration: 0.8, ease: "none" }, 0.4);
     }
-    loops.to(q("[data-a=glow]"), { opacity: 0.45, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: -1 });
+    loops
+      .to(q("[data-a=glow]"), { opacity: 0.45, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: -1 }, 0)
+      .to(q("[data-a=rosette]"), { rotation: 360, duration: 240, ease: "none", repeat: -1 }, 0);
   });
   return (
-    <SlideFrame ref={root} id="anonymity" phase={phase}>
+    <SlideFrame ref={root} id="anonymity" phase={phase} backdrop={<Guilloche a="rosette" x={960} y={476} size={1240} color="#C6A9FF" opacity={0.2} />}>
       <div data-a="title" className="box" style={{ left: 112, top: 52, width: 1500 }}>
         <h2><T t={slide.title} /></h2>
         {/* Lighter than --text-soft-on-dark, which reaches only 4.3:1 on this end of the gradient. */}
         <p className="body" style={{ color: "#E6DBFF" }}><T t={slide.subtitle} /></p>
       </div>
 
-      <Card a="reporter" box={{ left: 112, top: 276, width: 740, height: 400 }} style={{ padding: "36px 48px" }}>
+      <Card a="reporter" surface="plain" surfaceStyle={{ background: "#fff", mask: NOTCH }} box={{ left: 112, top: 276, width: 740, height: 400 }} className="on-light">
         <Person
           who={slide.reporter}
+          tear="#CDB9F5"
           code={codes.reporter}
           icon={
             <svg role="img" aria-label={tr(ui.citizenIcon)} width="120" height="120" viewBox="0 0 120 120">
@@ -97,9 +112,10 @@ export default function Anonymity({ phase }: SlideProps) {
           }
         />
       </Card>
-      <Card a="receiver" surface="plain" surfaceStyle={{ background: "var(--dark-bg)" }} box={{ left: 1068, top: 276, width: 740, height: 400 }} style={{ padding: "36px 48px" }}>
+      <Card a="receiver" surface="plain" surfaceStyle={{ background: "var(--dark-bg)", mask: NOTCH }} box={{ left: 1068, top: 276, width: 740, height: 400 }}>
         <Person
           who={slide.receiver}
+          tear="#5A45A0"
           code={codes.receiver}
           color="var(--amber)"
           icon={
@@ -122,6 +138,10 @@ export default function Anonymity({ phase }: SlideProps) {
         className="pointer-events-none absolute opacity-0"
         style={{ left: 820, top: 336, width: 280, height: 280, background: "radial-gradient(circle, rgba(255,201,77,0.6) 30%, rgba(255,201,77,0) 70%)" }}
       />
+      <svg className="absolute" style={{ left: 760, top: 276 }} width="400" height="400" fill="none" stroke="#FFC94D" strokeWidth="3" aria-hidden>
+        <circle data-a="ping" cx="200" cy="200" r="120" opacity="0" />
+        <circle data-a="ping" cx="200" cy="200" r="160" opacity="0" />
+      </svg>
       <svg data-a="shield" role="img" aria-label={tr(ui.shield)} className="absolute" style={{ left: 852, top: 366 }} width="216" height="220" viewBox="0 0 216 220">
         <path d="M108 18 L176 44 V104 Q176 168 108 202 Q40 168 40 104 V44 Z" fill="#FFC94D" />
         <path data-a="shackle" d="M90 98 V82 a18 18 0 0 1 36 0 V98" fill="none" stroke="#2B1263" strokeWidth="9" />
@@ -139,7 +159,15 @@ export default function Anonymity({ phase }: SlideProps) {
           className="!flex-row items-center"
           style={{ gap: 22, padding: "0 26px" }}
         >
-          <IconTile icon={item.icon} style={{ background: "#fff", color: "var(--purple)" }} />
+          <span className="relative">
+            <IconTile icon={item.icon} style={{ background: "#fff", color: "var(--purple)" }} />
+            {i < 3 && (
+              <svg className="absolute inset-0" width="84" height="84" fill="none" strokeLinecap="round" aria-hidden>
+                <path data-a="strike" d="M18 18L66 66" pathLength="1" strokeDasharray="1 2" stroke="#fff" strokeWidth="14" />
+                <path data-a="strike" d="M18 18L66 66" pathLength="1" strokeDasharray="1 2" stroke="#E5484D" strokeWidth="6" />
+              </svg>
+            )}
+          </span>
           <h3 style={{ fontSize: 34 }}><T t={item.title} /></h3>
         </Card>
       ))}

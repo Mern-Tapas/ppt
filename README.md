@@ -58,15 +58,22 @@ Put the new file in `public/assets/` with the **same name and type**, then build
 
 | File in `public/assets/` | Size in px |
 |---|---|
-| `photos/cover-arrest.jpg`, `photos/thanks-background.jpg` | 1920 × 976 |
+| `photos/cover-street.jpg`, `photos/cover-officers.webp` (transparent), `photos/thanks-background.jpg` | 1920 × 976 |
 | `photos/officer-screen.jpg` | 1160 × 976 |
 | `photos/citizen-phone-capture.jpg` | 1100 × 592 |
-| `photos/report-a.jpg`, `photos/report-b.jpg` | 600 × 400 |
+| `photos/report-a.jpg` (also on slides 3 and 5), `photos/report-b.jpg` | 600 × 400 |
 | `screens/website-home.jpg` | 1452 × 823 |
 | `screens/website-report-mobile.jpg` | 489 × 980 |
 | `screens/report-form-mandatory.png`, `screens/tracking-3-points.png` | 640 × 242 |
 | `screens/website-header.png` | 370 × 65 |
 
-Three pictures have marks placed on them. If the new picture is different, move the marks too: the red ring and the highlight in `components/slides/03-changes.tsx`, and the Packet and Vehicle boxes in `components/slides/09-progress.tsx`.
+The cover is two layers cut from `assets/originals/cover-photo-full.png`: the street and, in front of the name, the officers. Replace both together.
+
+Some pictures have marks placed on them. If the new picture is different, move the marks too:
+
+- Cover: the lamps of the police car (`BEACON` in `components/slides/01-cover.tsx`).
+- Slide 3: the red ring and the highlight.
+- Slide 6: the rings around the bell on the screen.
+- Slide 9: the Packet and Vehicle boxes, and the points that join reports A and B.
 
 The drawings are part of the slide code, so replacing a file in `public/assets/svg/` changes nothing on screen.

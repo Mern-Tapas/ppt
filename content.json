@@ -7,7 +7,7 @@
   },
   "footer": {
     "left": { "hi": "इंदौर पुलिस कमिश्नरेट", "en": "Indore Police Commissionerate" },
-    "rightSmall": { "hi": "निर्माता", "en": "Developed by" },
+    "rightSmall": { "hi": "Developed by", "en": "Developed by" },
     "rightBold": { "hi": "Tech Fox Solution", "en": "Tech Fox Solution" }
   },
   "controls": {

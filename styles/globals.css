@@ -219,6 +219,11 @@
     height: 100%;
     border-radius: 28px;
   }
+  .slide .on-light {
+    --fg: var(--ink);
+    --fg-soft: var(--text-soft);
+    color: var(--fg);
+  }
   .slide .card {
     --fg: var(--ink);
     --fg-soft: var(--text-soft);

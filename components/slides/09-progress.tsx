@@ -14,6 +14,13 @@ const slide = content.progress;
 const { photoAnalysis, duplicates } = slide;
 const [packet, vehicle] = photoAnalysis.labels as [Text, Text];
 
+/** The same thing in both photos: grey shirt, packet, maroon shirt. Coordinates on the card. */
+const MATCHES = [
+  [116, 160, 741, 180],
+  [186, 197, 654, 217],
+  [241, 160, 581, 142],
+] as const;
+
 const CORNERS = ["M16 66 V16 H66", "M770 16 H820 V66", "M16 384 V434 H66", "M820 384 V434 H770"];
 
 // The scan line rests at y = 222 and travels 190px to each side.
@@ -34,7 +41,7 @@ export default function Progress({ phase }: SlideProps) {
       .from(scan, { opacity: 0, duration: 0.15 }, SCAN.start);
 
     // Each box is uncovered from top to bottom by the passing line.
-    for (const [name, top, height] of [["packet", 143, 79], ["vehicle", 229, 191]] as const) {
+    for (const [name, top, height] of [["packet", 193, 66], ["vehicle", 229, 191]] as const) {
       const at = crossing(top);
       tl.from(q(`[data-a=${name}-box]`), { clipPath: "inset(0% 0% 100% 0%)", duration: crossing(top + height) - at, ease: "none" }, at)
         .from(q(`[data-a=${name}-label]`), enter({ y: 0, duration: 0.3 }), at);
@@ -42,7 +49,9 @@ export default function Progress({ phase }: SlideProps) {
 
     tl.from(q("[data-a=report-a]"), { opacity: 0, x: -200, rotation: 0, duration: 0.7, ease: "power3.out" }, 0.45)
       .from(q("[data-a=report-b]"), { opacity: 0, x: 200, rotation: 0, duration: 0.7, ease: "power3.out" }, 0.45)
-      .from(q("[data-a=equals]"), { opacity: 0, scale: 0.7, transformOrigin: "50% 50%", duration: 0.4, ease: "power2.out" }, 1.1);
+      .from(q("[data-a=match-dot]"), { opacity: 0, scale: 0.3, transformOrigin: "50% 50%", duration: 0.25, stagger: 0.04 }, 1.1)
+      .from(q("[data-a=match]"), { strokeDashoffset: 1.02, duration: 0.5, ease: "power1.inOut", stagger: 0.08 }, 1.25)
+      .from(q("[data-a=equals]"), { opacity: 0, scale: 0.7, transformOrigin: "50% 50%", duration: 0.4, ease: "power2.out" }, 1.6);
 
     // immediateRender off: the entrance decides where the line starts.
     loops
@@ -65,10 +74,10 @@ export default function Progress({ phase }: SlideProps) {
             <path key={d} data-a="corner" d={d} stroke="#FFF" strokeWidth="7" fill="none" strokeDasharray="100" />
           ))}
         </svg>
-        <div data-a="packet-box" className="absolute rounded-[10px] border-[5px] border-amber" style={{ left: 455.5, top: 143.5, width: 129, height: 79, clipPath: "inset(0% 0% 0% 0%)" }} />
+        <div data-a="packet-box" className="absolute rounded-[10px] border-[5px] border-amber" style={{ left: 474, top: 193, width: 118, height: 66, clipPath: "inset(0% 0% 0% 0%)" }} />
         <div data-a="vehicle-box" className="absolute rounded-[10px] border-[5px] border-[#C6A9FF]" style={{ left: 707.5, top: 229.5, width: 105, height: 191, clipPath: "inset(0% 0% 0% 0%)" }} />
         <div data-a="scan" className="absolute bg-[#C6A9FF]" style={{ left: 24, top: 222, width: 788, height: 5 }} />
-        <Pill a="packet-label" tone="amber" className="absolute" style={{ left: 458, top: 88 }}><T t={packet} /></Pill>
+        <Pill a="packet-label" tone="amber" className="absolute" style={{ left: 474, top: 138 }}><T t={packet} /></Pill>
         {/* Right-aligned with its box, so the longer English word grows inwards. */}
         <Pill a="vehicle-label" tone="white" className="absolute" style={{ right: 24, top: 174 }}><T t={vehicle} /></Pill>
         <Feature title={photoAnalysis.title} text={photoAnalysis.text} />
@@ -78,6 +87,15 @@ export default function Progress({ phase }: SlideProps) {
         <div className="absolute left-0 top-0" style={{ width: 836, height: 450, background: "linear-gradient(135deg, #7C4BE4 0%, #3A1C86 100%)" }} />
         <Report a="report-a" left={64} tilt={-5} src="photos/report-a.jpg" alt={ui.reportAPhoto} label={duplicates.reportA} />
         <Report a="report-b" left={482} tilt={5} src="photos/report-b.jpg" alt={ui.reportBPhoto} label={duplicates.reportB} />
+        <svg className="absolute left-0 top-0" width="836" height="450" viewBox="0 0 836 450" fill="none" aria-hidden>
+          {MATCHES.map(([x1, y1, x2, y2]) => (
+            <g key={x1}>
+              <path data-a="match" d={`M${x1} ${y1}L${x2} ${y2}`} pathLength="1" strokeDasharray="1 2" stroke="#FFC94D" strokeWidth="4" />
+              <circle data-a="match-dot" cx={x1} cy={y1} r="9" fill="#FFC94D" stroke="#2A1A00" strokeWidth="3" />
+              <circle data-a="match-dot" cx={x2} cy={y2} r="9" fill="#FFC94D" stroke="#2A1A00" strokeWidth="3" />
+            </g>
+          ))}
+        </svg>
         <svg data-a="equals" className="absolute" width="140" height="140" viewBox="0 0 140 140" style={{ left: 348, top: 155 }} role="img" aria-label={tr(ui.equals)}>
           <circle cx="70" cy="70" r="62" fill="#FFC94D" />
           <path d="M42 56 H98 M42 84 H98" stroke="#2A1A00" strokeWidth="12" strokeLinecap="round" />

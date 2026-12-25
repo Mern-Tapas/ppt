@@ -2,7 +2,7 @@
 
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
-import { useRef, type RefObject } from "react";
+import { useRef, type PointerEvent, type RefObject } from "react";
 
 gsap.registerPlugin(useGSAP);
 
@@ -28,10 +28,28 @@ export const enter = (vars: gsap.TweenVars = {}): gsap.TweenVars => ({
  * Slow zoom of a full-screen photo. It runs beside the entrance, not in it: leaving a slide jumps the
  * entrance to its end, and the photo would visibly snap.
  */
-export function zoomPhoto(tl: gsap.core.Timeline, photo: gsap.TweenTarget) {
-  const zoom = gsap.fromTo(photo, { scale: 1.08 }, { scale: 1, duration: 6, ease: "power1.out", paused: true });
+export function zoomPhoto(tl: gsap.core.Timeline, photo: gsap.TweenTarget, from = 1.08) {
+  const zoom = gsap.fromTo(photo, { scale: from }, { scale: 1, duration: 6, ease: "power1.out", paused: true });
   tl.call(() => void zoom.play(0), [], 0.01);
 }
+
+/** Moves each [data-depth] layer by that many px at most. x and y run from -1 to 1. */
+function parallax(area: HTMLElement, x: number, y: number) {
+  if (!matchMedia(MOTION_OK).matches) return;
+  for (const layer of area.querySelectorAll<HTMLElement>("[data-depth]")) {
+    const depth = Number(layer.dataset.depth);
+    gsap.to(layer, { x: x * depth, y: y * depth, duration: 0.6, ease: "power2.out", overwrite: true });
+  }
+}
+
+/** Spread on an area: its [data-depth] layers follow the pointer. */
+export const pointerParallax = {
+  onPointerMove(e: PointerEvent<HTMLElement>) {
+    const r = e.currentTarget.getBoundingClientRect();
+    parallax(e.currentTarget, ((e.clientX - r.left) / r.width) * 2 - 1, ((e.clientY - r.top) / r.height) * 2 - 1);
+  },
+  onPointerLeave: (e: PointerEvent<HTMLElement>) => parallax(e.currentTarget, 0, 0),
+};
 
 type Build = (tl: gsap.core.Timeline, loops: gsap.core.Timeline, q: gsap.utils.SelectorFunc) => void;
 

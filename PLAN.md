@@ -44,5 +44,7 @@ export default function What({ phase }: SlideProps) {
 
 ## Known differences from the reference
 
+- The owner asked for a richer deck after the first build, so the layouts no longer follow `reference/`. The cover is a layered poster (street, name, officers), slide 4 uses tear-off tickets, slide 7 a beat map, slide 8 a duty register, and a fine-line security rosette runs behind several slides. The text still comes only from `content.json`.
+- The footer says "Developed by" in both languages, as the owner asked.
 - Cover footer: the reference has the fox logo pushed to the right by mistake. `PROMPT.md` says the footer is the same on every slide with its edge at x = 1808, so that rule wins.
 - One language at a time, as `PROMPT.md` asks.
