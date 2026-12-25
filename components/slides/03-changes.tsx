@@ -62,7 +62,7 @@ export default function Changes({ phase }: SlideProps) {
             <div className="relative">
               <Img src={image} alt={alt ?? ""} width={660} height={250} style={{ borderRadius: 18, border: "2px solid #5A45A0" }} />
               {/* Placed on the star and on the three rows of the screenshots. */}
-              {number === 2 && <span data-a="ring" className="absolute rounded-full opacity-0" style={{ left: 347, top: 20, width: 26, height: 26, border: "3px solid var(--red)" }} />}
+              {number === 2 && <span data-a="ring" className="absolute rounded-full opacity-0" style={{ left: 349, top: 22, width: 22, height: 22, border: "3px solid var(--red)" }} />}
               {number === 3 && <span data-a="mark" className="absolute opacity-0" style={{ left: 10, top: 16, width: 220, height: 38, borderRadius: 12, background: "rgba(198,169,255,0.2)", border: "2px solid #C6A9FF" }} />}
             </div>
           </Card>
